@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm BHAVYANSH</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=notbhavyansh07" alt="notbhavyansh07" /></a> </p>
-
 - 🔭 I’m currently working on **VIBE CONNECT**
 
 - 🌱 I’m currently learning **AIML**
